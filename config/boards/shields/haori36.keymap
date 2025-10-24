@@ -1,0 +1,54 @@
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            display-name = "Default (QWERTY)";
+            bindings = <
+                &kp TAB   &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I   &kp O   &kp P   &kp BSPC
+                &kp LCTRL &kp A &mt LSHFT S &kp D &kp F &kp G   &kp H &kp J  &kp K   &kp L   &kp SEMI &kp SQT
+                &kp LSHFT &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &mt RSHFT RET
+                                 &kp LALT &mo 1 &kp SPACE &mo 2 &kp RGUI
+            >;
+        };
+
+        lower_layer {
+            display-name = "Lower";
+            bindings = <
+                &trans &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT &kp CARET &kp AMPS &kp ASTRK &kp LPAR &kp RPAR &kp DEL
+                &trans &kp UNDER &kp PLUS &kp LBRC &kp RBRC &kp PIPE &kp LEFT &kp DOWN &kp UP &kp RIGHT &kp GRAVE &kp TILDE
+                &trans &kp ESC &kp LGUI &kp LALT &kp CLCK &kp DQT &kp HOME &kp END &kp PG_UP &kp PG_DN &kp PSCRN &mt RSHFT SPACE
+                                      &trans &trans &kp RET &mo 3 &trans
+            >;
+        };
+
+        raise_layer {
+            display-name = "Raise";
+            bindings = <
+                &trans &kp N1 &kp N2 &kp N3 &kp N4 &kp N5 &kp N6 &kp N7 &kp N8 &kp N9 &kp N0 &kp DEL
+                &trans &kp MINUS &kp EQUAL &kp LBKT &kp RBKT &kp BSLH &kp F1 &kp F2 &kp F3 &kp F4 &kp F5 &kp F6
+                &trans &kp ESC &kp LGUI &kp RALT &kp CLCK &kp DQT &kp F7 &kp F8 &kp F9 &kp F10 &kp F11 &kp F12
+                                  &trans &mo 3 &kp BSPC &trans &trans
+            >;
+        };
+
+         steno_layer {
+            display-name = "Steno (Gemini)";
+            bindings = <
+                &kp STN_S1 &kp STN_TL &kp STN_PL &kp STN_HL &kp STN_ST1 &kp STN_ST2   &kp STN_FR &kp STN_PL &kp STN_TR &kp STN_DR &kp STN_F2 &kp STN_DA
+                &kp STN_S2 &kp STN_KL &kp STN_WL &kp STN_RL &kp STN_ST3 &kp STN_ST4   &kp STN_RR &kp STN_BR &kp STN_GR &kp STN_SR &kp STN_ZR &none
+                &none &none &none &kp STN_NUM &kp STN_A &kp STN_O &kp STN_E &kp STN_U &kp STN_NUM &none &none &none
+            >;
+        };
+
+        adjust_layer {
+            display-name = "Adjust";
+            bindings = <
+                &rgb_ug RGB_BRI &rgb_ug RGB_SAI &rgb_ug RGB_HUI &rgb_ug RGB_EFF &none &rgb_ug RGB_TOG
+                &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_CLR
+                &sys_reset &trans &trans &trans &trans &trans
+                &trans &trans &tog 3 &trans &trans
+            >;
+        };
+    };
+};
